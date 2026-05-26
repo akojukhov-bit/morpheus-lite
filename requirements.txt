@@ -1,0 +1,9 @@
+kafka-python
+pandas
+streamlit
+scikit-learn
+plotly
+fastapi
+uvicorn
+langgraph
+langchain
